@@ -227,3 +227,4 @@ For support, email support@cryptoplatform.com or create an issue.
 ---
 
 **Disclaimer**: This is a demo project for educational purposes. Use at your own risk.
+# Crypto-Investment
